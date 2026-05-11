@@ -1,0 +1,25 @@
+[project]
+name = "envda"
+version = "0.1.0"
+description = "Envda professional project scaffold"
+authors = ["Cyberpunk <cyberpunk@example.com>"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.0"
+]
+
+[project.urls]
+Homepage = "https://example.com/envda"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["find:"]
